@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <form >
+    <h1 class="h1" >Course Registration form</h1>
+    
+      <fieldset>
+        <legend >Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="firstname">First Name*</label></td>
+            <td>
+              <input 
+                type="text"
+                placeholder="Eg:sneha"
+                maxlength="25"
+                minlength="2"
+                required
+              />
+              <p>Enter your name</p>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="surname">surname</label></td>
+            <td>
+              <input type="text" placeholder="Yandrapalli" optional />
+<p>Enter your surname</p>
+  
+            </td>
+          
+          </tr>
+          <tr>
+            <td><label for="mobnum">Mobile Number*</label></td>
+            <td>
+              <input type="tel" placeholder="+919347790759" required />
+              <p>Enter your mobilenumber</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email*</label></td>
+            <td>
+              <input
+                required
+                type="email"
+                placeholder="lathasneha925@gmail.com"
+              /><p>Enter a valid email</p>
+              <img class="invalid" src="/no.png" alt="">
+              <img class="valid" src="/check.png" alt="">
+            </td>
+          </tr>
+          <tr>
+            <td><label for="password">Password*</label></td>
+            <td>
+              <input
+                required
+                type="password"
+                placeholder="Include atleast 1 UC,I UC"
+              /><p>Enter your password</p>
+            </td>
+          </tr>
+          <tr>
+            <td ><label for="dob">DOB*</label></td>
+            <td><input type="date" required/><p>Enter your DOB</p></td>
+          </tr>
+          <tr>
+            <td><label for="gender">gender</label></td>
+            <td>
+              <input name="gender" type="radio" value="MALE" required/>
+              <label>Male</label>
+              <input name="gender" type="radio" value="FEMALE" required />
+              <label>Female</label>
+              
+            </td>
+          </tr>
+            <td><label for="" country>Select Country</label></td>
+            <td>
+              <select>
+                <option value="">---Select Country---</option>
+                <option value="INDIA">INDIA</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+              </select>
+             
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pic">Upload Picture*</label></td>
+            <td><input type="file" multiple  required/><br /></td>
+          </tr>
+          <tr>
+            <td><button>Reset</button></td>
+          <tr>
+        </table>
+      </fieldset>
+      &nbsp;
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td>
+              <label for="">Select Course </label></td>
+              <td><select name="" id="">
+                <option value="">--Select course---</option>
+                <option value="">Python</option>
+                <option value="">Java</option>
+                <option value="">Data Science</option>
+              </select></td>
+              <tr>
+            <td><label for="gender">Delivery Mode</label></td>
+            <td>
+              <input name="gender" type="radio" value="ONLINE" />
+              <label>ONLINE</label>
+              <input name="gender" type="radio" value="OFFLINE" />
+              <label>OFFLINE</label>
+            </td>
+              <tr>
+                <td>Give me Feedback</td>
+                <td><input type="text" style="padding:5px; width:200px; height:50px">
+                <p>give your feedback</p></td>
+              </tr>
+              <tr>
+                <td>
+                   <button>SUBMIT</button>
+                </td>
+              </tr> 
+    </fieldset>
+  </form>
+  </body>
+</html>
